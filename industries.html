@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Industries | Trust One ERP Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Responsive Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" aria-label="Trust One ERP Solutions Home">
+        <img src="image/trust_one_logo.png" alt="Trust One ERP Solutions" class="logo-img">
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <div class="nav-link-row">
+              <a href="services.html" class="nav-link">Services</a>
+              <button type="button" class="dropdown-toggle" aria-label="Toggle Services menu" aria-expanded="false">
+                <i class="fas fa-chevron-down" aria-hidden="true"></i>
+              </button>
+            </div>
+            <ul class="dropdown-menu">
+              <li><a href="services.html#bc-implementation">Dynamics 365 Business Central</a></li>
+              <li><a href="services.html#fo-implementation">Dynamics 365 F&amp;O</a></li>
+              <li><a href="services.html#power-platform">Power Platform &amp; Power BI</a></li>
+              <li><a href="services.html#cloud-migration">Cloud &amp; ERP Migrations</a></li>
+            </ul>
+          </li>
+
+          
+
+          <li class="nav-item">
+            <div class="nav-link-row">
+              <a href="industries.html" class="nav-link">Industries</a>
+              <button type="button" class="dropdown-toggle" aria-label="Toggle Industries menu" aria-expanded="false">
+                <i class="fas fa-chevron-down" aria-hidden="true"></i>
+              </button>
+            </div>
+            <ul class="dropdown-menu">
+              <li><a href="industries.html#manufacturing">Manufacturing &amp; Operations</a></li>
+              <li><a href="industries.html#trading-distribution">Trading &amp; Distribution</a></li>
+              <li><a href="industries.html#agri-commodities-trading">Agri &amp; Edible Oils</a></li>
+              <li><a href="industries.html#energy-trading">Energy, Metals &amp; Projects</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <div class="nav-link-row">
+              <a href="product.html" class="nav-link">Product</a>
+              <button type="button" class="dropdown-toggle" aria-label="Toggle Product menu" aria-expanded="false">
+                <i class="fas fa-chevron-down" aria-hidden="true"></i>
+              </button>
+            </div>
+            <ul class="dropdown-menu">
+              <li><a href="product.html#aptis-flow-ctrm">Aptis Flow CTRM</a></li>
+              <li><a href="product.html#aptis-flow-etrm">Aptis Flow ETRM</a></li>
+              <li><a href="product.html#aptis-flow-payroll">Aptis Flow Payroll</a></li>
+              <li><a href="product.html#faq">Frequently Asked Questions</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a href="contact.html" class="nav-link">Contact</a>
+          </li>
+        </ul>
+
+        <a href="contact.html?topic=demo" class="btn btn-primary nav-cta-mobile">Get a Demo</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="contact.html?topic=demo" class="btn btn-primary nav-cta-desktop">Get a Demo</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+          <i class="fas fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Industries We Serve</h1>
+      <p>Purpose-built Microsoft Dynamics 365 and CTRM configurations tailored to the operational, supply chain, and financial demands of 12 specialized industries.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Industries</h2>
+        <p>Scalable industry solutions built natively on Microsoft Dynamics 365 Business Central, Finance &amp; Operations, and Power Platform.</p>
+      </div>
+
+      <div class="industry-grid">
+        <div class="industry-card" id="manufacturing">
+          <div>
+            <div class="industry-card-header">
+              <div class="industry-icon-wrap">
+                <img src="icon/industries_icon.png" alt="Manufacturing icon" class="industry-icon" loading="lazy">
+              </div>
+              <h3>Manufacturing</h3>
+            </div>
+            <p>Streamline production planning, multi-level bills of materials, shop-floor scheduling, and real-time job costing across discrete and process manufacturing plants.</p>
+          </div>
+          <div class="industry-tags">
+            Production BOM &amp; routing · Capacity planning · Shop-floor control
+          </div>
+        </div>
+
+        <div class="industry-card" id="trading-distribution">
+          <div>
+            <div class="industry-card-header">
+              <div class="industry-icon-wrap">
+                <img src="icon/Trading & Distribution.png" alt="Trading &amp; Distribution icon" class="industry-icon" loading="lazy">
+              </div>
+              <h3>Trading &amp; Distribution</h3>
+            </div>
+            <p>Unify multi-currency procurement, order fulfillment, landed-cost allocation, and margin analytics for high-volume wholesale and global trading desks.</p>
+          </div>
+          <div class="industry-tags">
+            Multi-currency orders · Landed cost tracking · Margin visibility
+          </div>
+        </div>
+
+        <div class="industry-card" id="retails-distribution">
+          <div>
+            <div class="industry-card-header">
+              <div class="industry-icon-wrap">
+                <img src="icon/Retails & Distribution.png" alt="Retails &amp; Distribution icon" class="industry-icon" loading="lazy">
+              </div>
+              <h3>Retails &amp; Distribution</h3>
+            </div>
+            <p>Synchronize POS sales, omnichannel pricing, store replenishment, and central warehouse inventory from one connected Dynamics 365 retail backbone.</p>
+          </div>
+          <div class="industry-tags">
+            Omnichannel inventory · Automated replenishment · POS &amp; store sync
+          </div>
+        </div>
+
+        <div class="industry-card" id="supply-chain-logistics">
+          <div>
+            <div class="industry-card-header">
+              <div class="industry-icon-wrap">
+                <img src="icon/Supply Chain & Logistics.png" alt="Supply Chain &amp; Logistics icon" class="industry-icon" loading="lazy">
+              </div>
+              <h3>Supply Chain &amp; Logistics</h3>
+            </div>
+            <p>Gain end-to-end shipment visibility across warehouses, fleets, freight carriers, and customs milestones with automated dispatch and demand forecasting.</p>
+          </div>
+          <div class="industry-tags">
+            Warehouse &amp; WMS · Fleet &amp; freight routing · Demand forecasting
+          </div>
+        </div>
+
+        <div class="industry-card" id="food-beverages">
+          <div>
+            <div class="industry-card-header">
+              <div class="industry-icon-wrap">
+                <img src="icon/Food & Beverages.png" alt="Food &amp; Beverages icon" class="industry-icon" loading="lazy">
+              </div>
+              <h3>Food &amp; Beverages</h3>
+            </div>
+            <p>Enforce batch traceability, shelf-life FEFO picking, recipe formulation, and quality compliance from raw ingredient intake to finished goods dispatch.</p>
+          </div>
+          <div class="industry-tags">
+            Lot &amp; expiry tracking · Recipe formulation · Quality compliance
+          </div>
+        </div>
+
+        <div class="industry-card" id="textiles-apparels">
+          <div>
+            <div class="industry-card-header">
+              <div class="industry-icon-wrap">
+                <img src="icon/Textiles & Apparels.png" alt="Textiles &amp; Apparels icon" class="industry-icon" loading="lazy">
+              </div>
+              <h3>Textiles &amp; Apparels</h3>
+            </div>
+            <p>Manage size-color-style variants, fabric dye-lot tracking, subcontracting workflows, and seasonal order books across spinning, weaving, and garmenting.</p>
+          </div>
+          <div class="industry-tags">
+            Style &amp; size matrices · Dye-lot traceability · Subcontracting
+          </div>
+        </div>
+
+        <div class="industry-card" id="edible-oils">
+          <div>
+            <div class="industry-card-header">
+              <div class="industry-icon-wrap">
+                <img src="icon/Edible Oils.png" alt="Edible Oils icon" class="industry-icon" loading="lazy">
+              </div>
+              <h3>Edible Oils</h3>
+            </div>
+            <p>Handle bulk crushing, refining yield monitoring, tank farm dip measurements, and volatile commodity pricing formulas across crude and packed edible oils.</p>
+          </div>
+          <div class="industry-tags">
+            Tank &amp; bulk storage · Refining yield control · Formula pricing
+          </div>
+        </div>
+
+        <div class="industry-card" id="project-management">
+          <div>
+            <div class="industry-card-header">
+              <div class="industry-icon-wrap">
+                <img src="icon/Project Management.png" alt="Project Management icon" class="industry-icon" loading="lazy">
+              </div>
+              <h3>Project Management</h3>
+            </div>
+            <p>Track project budgets, resource allocation, time-and-material billing, and milestone revenue recognition in real time on Microsoft Dynamics 365.</p>
+          </div>
+          <div class="industry-tags">
+            WBS &amp; cost budgeting · Resource utilization · Milestone billing
+          </div>
+        </div>
+
+        <div class="industry-card" id="constructions">
+          <div>
+            <div class="industry-card-header">
+              <div class="industry-icon-wrap">
+                <img src="icon/Constructions.png" alt="Constructions icon" class="industry-icon" loading="lazy">
+              </div>
+              <h3>Constructions</h3>
+            </div>
+            <p>Control subcontractor valuations, BOQ estimates, site material requisitions, equipment rentals, and retention accounting across multi-site infrastructure builds.</p>
+          </div>
+          <div class="industry-tags">
+            BOQ &amp; cost control · Subcontractor billing · Site inventory
+          </div>
+        </div>
+
+        <div class="industry-card" id="agri-commodities-trading">
+          <div>
+            <div class="industry-card-header">
+              <div class="industry-icon-wrap">
+                <img src="icon/Agri Commodities Trading.png" alt="Agri Commodities Trading icon" class="industry-icon" loading="lazy">
+              </div>
+              <h3>Agri Commodities Trading</h3>
+            </div>
+            <p>Manage physical grain, oilseed, and soft commodity contracts with moisture/grade adjustments, vessel nominations, and integrated hedge position tracking.</p>
+          </div>
+          <div class="industry-tags">
+            Quality &amp; moisture specs · Vessel nominations · Position &amp; hedging
+          </div>
+        </div>
+
+        <div class="industry-card" id="metal-recycling">
+          <div>
+            <div class="industry-card-header">
+              <div class="industry-icon-wrap">
+                <img src="icon/Metal Recycling.png" alt="Metal Recycling icon" class="industry-icon" loading="lazy">
+              </div>
+              <h3>Metal Recycling</h3>
+            </div>
+            <p>Automate weighbridge intake, scrap grading, assay-based settlements, yard inventory processing, and LME-linked pricing for ferrous and non-ferrous metals.</p>
+          </div>
+          <div class="industry-tags">
+            Weighbridge &amp; assay · Scrap yard grading · LME index pricing
+          </div>
+        </div>
+
+        <div class="industry-card" id="energy-trading">
+          <div>
+            <div class="industry-card-header">
+              <div class="industry-icon-wrap">
+                <img src="icon/Energy Trading.png" alt="Energy Trading icon" class="industry-icon" loading="lazy">
+              </div>
+              <h3>Energy Trading</h3>
+            </div>
+            <p>Run end-to-end physical and derivative workflows for crude oil, refined fuels, LNG, and power—covering formula pricing, terminal ops, MTM risk, and settlement.</p>
+          </div>
+          <div class="industry-tags">
+            Physical &amp; derivatives · Mark-to-market risk · Terminal operations
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-white">
+    <div class="container">
+      <div class="section-header">
+        <h2>Built for Real Enterprise &amp; Commodity Operations</h2>
+        <p>Purpose-built ERP and CTRM workflows engineered around the operational realities of modern enterprises.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <h3><i class="fas fa-route" aria-hidden="true" style="color: var(--primary-blue); margin-right: 8px;"></i> End-to-End Lifecycle Control</h3>
+          <p>Complete operational lifecycle from procurement and production to logistics, contract management, and real-time settlement.</p>
+        </div>
+        <div class="service-card">
+          <h3><i class="fas fa-cubes" aria-hidden="true" style="color: var(--primary-blue); margin-right: 8px;"></i> ERP-Native Architecture</h3>
+          <p>Built natively on Microsoft Dynamics 365 with unified ledger integration, eliminating data silos and reducing complexity.</p>
+        </div>
+        <div class="service-card">
+          <h3><i class="fas fa-rocket" aria-hidden="true" style="color: var(--primary-blue); margin-right: 8px;"></i> Rapid Box Pack Deployment</h3>
+          <p>Go live in weeks, not months. Pre-configured industry workflows ready for customization to your specific operations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <h2>Not Sure If Your Industry Is Covered?</h2>
+      <p>Speak with our Microsoft Dynamics 365 specialists — we'll help you map your operational workflows.</p>
+      <div class="cta-buttons">
+        <a href="contact.html?topic=industries" class="btn btn-light">Talk to an Expert <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo footer-logo" aria-label="Trust One ERP Solutions Home">
+            <img src="image/trust_one_logo.png" alt="Trust One ERP Solutions" class="logo-img">
+          </a>
+          <p class="footer-tagline">CTRM &amp; ERP solutions for commodity traders, built on Microsoft Dynamics 365 Business Central.</p>
+        </div>
+        <div>
+          <h4>Product</h4>
+          <a href="product.html#aptis-flow-ctrm">Aptis Flow CTRM</a>
+          <a href="product.html#aptis-flow-etrm">Aptis Flow ETRM</a>
+          <a href="product.html#aptis-flow-payroll">Aptis Flow Payroll</a>
+          <a href="product.html#core-solutions">Core Capabilities</a>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <a href="services.html#bc-implementation">Dynamics 365 Business Central</a>
+          <a href="services.html#fo-implementation">Dynamics 365 F&amp;O</a>
+          <a href="services.html#power-bi">Power Platform &amp; Power BI</a>
+          <a href="services.html#amc-support">AMC Support &amp; Azure</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="industries.html">Industries</a>
+          <a href="contact.html">Contact</a>
+          <a href="product.html#faq">Resources &amp; FAQ</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Trust One ERP Solutions Tech. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="legal.html#terms">Terms &amp; Conditions</a>
+          <a href="legal.html#privacy">Privacy Policy</a>
+          <a href="legal.html#disclaimer">Disclaimer</a>
+        </div>
+        <div class="footer-social">
+          <a href="contact.html" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+          <a href="contact.html" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+          <a href="contact.html" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
